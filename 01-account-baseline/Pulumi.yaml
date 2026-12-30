@@ -1,5 +1,5 @@
 name: 01-account-baseline
-description: The account baseline for the Milliman ESC Training - Webhooks, Deployments, and Base Config setup
+description: The account baseline for the ESC Training - Webhooks, Deployments, and Base Config setup
 runtime:
   name: nodejs
   options:
